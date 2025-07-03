@@ -14,7 +14,7 @@ print(stack)
 stack.pop()
 stack.pop()
 stack.pop()
-print(stack)
+#print(stack)
 
 
 if stack_is_empty:
